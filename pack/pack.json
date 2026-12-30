@@ -690,5 +690,11 @@
         ]
       ]
     }
+  },
+  "storyFirst": {
+    "learnSize": 4,
+    "charSize": 5,
+    "readReady": 0.85,
+    "tapCap": 3
   }
 }
